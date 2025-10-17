@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Movie Reccomendation Form</title>
+
+<!---GOOGLE FONT--->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+
+<style type= "text/css"> 
+
+		body {	
+			/*background-color: #fce1b8;*/
+			background-image: url("https://i.pinimg.com/736x/16/c2/bf/16c2bfcfebdd705faa1baf9e4d2b0155.jpg");
+			font-family:"Merriweather", serif;
+		}
+
+		h1{
+			text-align: center;
+		}
+
+		p {
+			text-align: center;
+		}
+
+		form{
+			margin: 10% auto;
+			background-color: #fcdcec;
+			width: 50%;
+			padding: 20px;
+			border-radius:15px ;
+			box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.15);
+
+		}
+
+		select{
+			width: 50%;
+			padding: 1.5%;
+		}
+
+		input{
+
+			padding: 1.5%;
+			box-align: center;
+
+		}	
+</style>
+
+
+</head>
+
+<body>
+	<form>
+	<h1>Movie Reccomendation</h1> <br> 
+	<fieldset>
+	<legend>Customer Information</legend>
+
+	<label for= "fullname">Your Name:</label> <br>
+	<input type="text" name="fullname">
+<br><br>	
+
+	<label for= "form-email">Email:</label> <br>
+	<input type="text" name="form-email">	
+<br><br>
+
+<label for= "movie-title">Reccomended movie title:</label> <br>
+	<input type="text" name="movie-title">
+
+<br><br>	
+	<label for= "delivery">Why do you reccomend it?</label> <br>
+	<textarea cols="45" rows= "6" placeholder="I reccomend it because..."></textarea>
+<br><br>
+
+<!--- Genres -->
+	<br>
+		<legend> Genres (select all that apply):</legend><br> 
+		<input type="checkbox" name="Genres" value="Action">
+		<label>Action</label>	
+
+		<input type="checkbox" name="Genres" value="Comedy">
+		<label>Comedy</label>
+
+		<input type="checkbox" name="Genres" value="Drama">
+		<label>Drama</label>
+
+		<input type="checkbox" name="Genres" value="Fantasy">
+		<label>Fantasy</label>
+
+		<input type="checkbox" name="Genres" value="Sci-Fi">
+		<label>Sci-Fi</label>
+
+<!---Rate the Movie--->		
+		
+	<br><br>
+		<legend> Rate the Movie:</legend><br>
+		<input type="radio" name="rate" value="1">  
+		<label for= "rate">1</label>	
+		<input type="radio" name="rate" value="2">  
+		<label for= "rate">2</label>	
+		<input type="radio" name="rate" value="3">  
+		<label for= "rate">3</label>	
+		<input type="radio" name="rate" value="4">  
+		<label for= "rate">4</label>	
+		<input type="radio" name="rate" value="5">  
+		<label for= "rate">5</label>	
+
+<!---Where did u watch it--->
+
+		<br><br> 
+		<legend>Where did you watch it?</legend><br>
+		<select id="">
+			<option value="netflix">Netflix</option>
+			<option value="cinema">Cinema</option>
+			<option value="prime">Prime</option>
+			<option value="hbo">HBO</option>
+			<option value="other">Other (e.g.: illegal websites)</option>
+
+			
+			
+		</select>
+
+	</fieldset>	
+	<br>	
+<input type="submit" name="Submit Reccomendation">
+<input type="reset" name="Restart">
+
+
+
+</body>
+</html>
